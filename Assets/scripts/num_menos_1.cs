@@ -17,10 +17,11 @@ public class num_menos_1 : MonoBehaviour
 public void mostrarresultados(){
    resultado=float.Parse(input.text);
 cantidad=cantidad+1;
-   if (resultado>0){
-   txt_num.text=(resultado-cantidad).ToString();
-   txt_num.gameObject.SetActive(true); }
-   else {
+resultado=resultado-cantidad;
+   if (float.Parse(input.text) ==cantidad){
     txt_num.text=(0).ToString();
    }
+    else if (resultado>0){
+   txt_num.text=(resultado).ToString();
+   txt_num.gameObject.SetActive(true); }
 }}
